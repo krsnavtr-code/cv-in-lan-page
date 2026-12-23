@@ -9,7 +9,7 @@ export default function PrivacyPolicyContent() {
           1. Introduction &amp; Scope
         </h2>
         <p className="mb-3">
-          This Privacy Policy outlines how <strong>CollegeVihar</strong> (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) collects, processes, stores, and protects the personal and academic information you share with us through our website (<a href="https://collegevihar.com" className="text-blue-700 underline">collegevihar.com</a>) and its associated educational landing pages and subdomains.
+          This Privacy Policy outlines how <strong>CollegeVihar</strong> (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) collects, processes, stores, and protects the personal and academic information you share with us through our website (<a href="https://collegevihar.in" className="text-blue-700 underline">collegevihar.in</a>) and its associated educational landing pages and subdomains.
         </p>
         <p>
           We are committed to maintaining the confidentiality, integrity, and security of your personal information in strict accordance with the <em>Information Technology Act, 2000</em>, the <em>Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (SPDI Rules)</em>, and applicable digital advertising guidelines.
@@ -74,7 +74,7 @@ export default function PrivacyPolicyContent() {
           By submitting your details on our enquiry forms, you expressly consent to receive academic advisory communications from CollegeVihar and its verified counselors via phone call, SMS, WhatsApp, and email, overriding any National Do Not Disturb (NDNC / DND) registration for this specific academic inquiry.
         </p>
         <p className="text-sm">
-          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:support@collegevihar.com" className="text-blue-700 underline font-semibold">support@collegevihar.com</a> or replying &quot;STOP&quot; to our WhatsApp messages.
+          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:support@collegevihar.in" className="text-blue-700 underline font-semibold">support@collegevihar.in</a> or replying &quot;STOP&quot; to our WhatsApp messages.
         </p>
       </div>
 
@@ -114,7 +114,7 @@ export default function PrivacyPolicyContent() {
           <div><strong>Designation:</strong> Data Protection &amp; Grievance Officer</div>
           <div><strong>Organisation:</strong> CollegeVihar Educational Advisory</div>
           <div><strong>Office Address:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India</div>
-          <div><strong>Direct Grievance Email:</strong> <a href="mailto:grievance@collegevihar.com" className="text-blue-700 underline font-medium">grievance@collegevihar.com</a> (copy to <a href="mailto:info@collegevihar.com" className="text-blue-700 underline font-medium">info@collegevihar.com</a>)</div>
+          <div><strong>Direct Grievance Email:</strong> <a href="mailto:grievance@collegevihar.in" className="text-blue-700 underline font-medium">grievance@collegevihar.in</a> (copy to <a href="mailto:info@collegevihar.in" className="text-blue-700 underline font-medium">info@collegevihar.in</a>)</div>
           <div><strong>Helpline Number:</strong> +91 9266585858</div>
           <div><strong>Response Timeline:</strong> Within 48 business hours</div>
         </div>

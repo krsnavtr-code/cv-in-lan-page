@@ -36,7 +36,7 @@ export default function PolicyLayout({
           <div className="flex items-center gap-4 text-[11px] text-slate-300">
             <span>Helpline: <strong className="text-white font-semibold">+91 9266585858</strong></span>
             <span className="hidden sm:inline text-white/30">•</span>
-            <span className="hidden sm:inline">Email: <strong className="text-white font-semibold">info@collegevihar.com</strong></span>
+            <span className="hidden sm:inline">Email: <strong className="text-white font-semibold">info@collegevihar.in</strong></span>
           </div>
         </div>
       </div>
@@ -156,7 +156,7 @@ export default function PolicyLayout({
               <strong>Corporate Address:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India (Near Lohia Kia Sales).
             </p>
             <p>
-              <strong>Contact Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@collegevihar.com | <strong>Support:</strong> support@collegevihar.com
+              <strong>Contact Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@collegevihar.in | <strong>Support:</strong> support@collegevihar.in
             </p>
             <p className="text-slate-400 pt-2">
               © {new Date().getFullYear()} CollegeVihar. All rights reserved. CollegeVihar is an authorized admission counseling & marketing channel partner for Online Manipal and Amity University Online, and provides independent guidance for IGNOU programmes.

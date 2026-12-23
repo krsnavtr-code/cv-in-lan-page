@@ -105,14 +105,14 @@ export default function ContactUsContent() {
               <h3 className="font-bold text-slate-900 text-sm">Official Email Support</h3>
               <p className="text-slate-700">
                 General &amp; Admission Inquiries:{" "}
-                <a href="mailto:info@collegevihar.com" className="font-semibold text-blue-700 hover:underline">
-                  info@collegevihar.com
+                <a href="mailto:info@collegevihar.in" className="font-semibold text-blue-700 hover:underline">
+                  info@collegevihar.in
                 </a>
               </p>
               <p className="text-slate-700">
                 Student Support &amp; Verification:{" "}
-                <a href="mailto:support@collegevihar.com" className="font-semibold text-blue-700 hover:underline">
-                  support@collegevihar.com
+                <a href="mailto:support@collegevihar.in" className="font-semibold text-blue-700 hover:underline">
+                  support@collegevihar.in
                 </a>
               </p>
             </div>

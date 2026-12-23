@@ -54,7 +54,7 @@ async function sendLeadNotificationToAdmin(leadData) {
     adminEmail: customAdminEmail,
   } = leadData;
 
-  const safeSubdomain = subdomain ? String(subdomain).trim() : "collegevihar.com";
+  const safeSubdomain = subdomain ? String(subdomain).trim() : "collegevihar.in";
   const normalizedSubdomain = safeSubdomain.toLowerCase();
 
   const adminEmail = (
@@ -66,7 +66,7 @@ async function sendLeadNotificationToAdmin(leadData) {
   const fromName = (process.env.MAIL_FROM_NAME || "Collegevihar")
     .replace(/['"]/g, "")
     .trim();
-  const fromAddress = (process.env.MAIL_FROM_ADDRESS || "noreply@collegevihar.com")
+  const fromAddress = (process.env.MAIL_FROM_ADDRESS || "noreply@collegevihar.in")
     .replace(/['"]/g, "")
     .trim();
 

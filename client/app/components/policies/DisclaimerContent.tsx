@@ -136,7 +136,7 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
         <div className="mt-2 font-medium text-slate-700">
           Legal &amp; Compliance Cell, CollegeVihar<br />
           Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301<br />
-          Phone: +91 9266585858 | Email: info@collegevihar.com
+          Phone: +91 9266585858 | Email: info@collegevihar.in
         </div>
       </div>
     </div>

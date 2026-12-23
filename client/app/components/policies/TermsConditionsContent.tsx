@@ -9,7 +9,7 @@ export default function TermsConditionsContent() {
           1. Terms of Use &amp; Acceptance
         </h2>
         <p className="mb-3">
-          Welcome to <strong>CollegeVihar</strong>. These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to and use of our educational portal (<a href="https://collegevihar.com" className="text-blue-700 underline">collegevihar.com</a>) and all related subdomains and landing pages.
+          Welcome to <strong>CollegeVihar</strong>. These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to and use of our educational portal (<a href="https://collegevihar.in" className="text-blue-700 underline">collegevihar.in</a>) and all related subdomains and landing pages.
         </p>
         <p>
           By accessing this website, submitting an inquiry, or consulting with our academic advisors, you acknowledge that you have read, understood, and agreed to be legally bound by these Terms and our Privacy Policy. If you do not agree with any part of these Terms, please do not use this portal.
@@ -103,7 +103,7 @@ export default function TermsConditionsContent() {
       </div>
 
       <div className="pt-4 border-t border-slate-200 text-xs text-slate-500">
-        For legal inquiries or notices regarding these Terms, please contact our Legal Cell at <a href="mailto:info@collegevihar.com" className="text-blue-700 underline font-semibold">info@collegevihar.com</a>.
+        For legal inquiries or notices regarding these Terms, please contact our Legal Cell at <a href="mailto:info@collegevihar.in" className="text-blue-700 underline font-semibold">info@collegevihar.in</a>.
       </div>
     </div>
   );

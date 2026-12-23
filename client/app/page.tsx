@@ -18,19 +18,19 @@ const PARTNER_PROGRAMS = [
     programs: [
       {
         name: "Online MBA (Master of Business Administration)",
-        url: "https://onlinemanipalmba.collegevihar.com",
+        url: "https://onlinemanipalmba.collegevihar.in",
         desc: "NAAC A+ UGC-DEB entitled degree with 13 in-demand career specialisations and Coursera certifications.",
         fees: "₹1,75,000 Total (0% EMI Available)",
       },
       {
         name: "Online MCA (Master of Computer Applications)",
-        url: "https://onlinemanipalmca.collegevihar.com",
+        url: "https://onlinemanipalmca.collegevihar.in",
         desc: "Cloud computing, Full Stack, and AI-focused curriculum designed for software industry roles.",
         fees: "₹1,58,000 Total (0% EMI Available)",
       },
       {
         name: "Online BBA (Bachelor of Business Administration)",
-        url: "https://onlinemanipalbba.collegevihar.com",
+        url: "https://onlinemanipalbba.collegevihar.in",
         desc: "Foundational business management degree for 10+2 graduates with global career electives.",
         fees: "₹1,35,000 Total (0% EMI Available)",
       },
@@ -43,19 +43,19 @@ const PARTNER_PROGRAMS = [
     programs: [
       {
         name: "Amity Online MBA",
-        url: "https://amityonlinemba.collegevihar.com",
+        url: "https://amityonlinemba.collegevihar.in",
         desc: "Globally accredited (WASC, QS Ranked) online MBA with Harvard Business Publishing simulations.",
         fees: "₹1,99,000 Total (Scholarships up to 45%)",
       },
       {
         name: "Amity Online MCA",
-        url: "https://amityonlinemca.collegevihar.com",
+        url: "https://amityonlinemca.collegevihar.in",
         desc: "Advanced software engineering, cyber security, and machine learning degree pathways.",
         fees: "₹1,70,000 Total (0% EMI Available)",
       },
       {
         name: "Amity Online BBA",
-        url: "https://amityonlinebba.collegevihar.com",
+        url: "https://amityonlinebba.collegevihar.in",
         desc: "Industry-aligned undergraduate degree with digital marketing and finance specialisations.",
         fees: "₹1,45,000 Total (0% EMI Available)",
       },
@@ -68,7 +68,7 @@ const PARTNER_PROGRAMS = [
     programs: [
       {
         name: "IGNOU Online MBA Guidance Portal",
-        url: "https://ignouonlinemba.collegevihar.com",
+        url: "https://ignouonlinemba.collegevihar.in",
         desc: "AICTE-recognized central university MBA advisory, syllabus clarification, and Samarth portal submission guidance.",
         fees: "₹62,000 Total (Affordable Govt Fee Structure)",
       },
@@ -274,7 +274,7 @@ export default function RootHomePage() {
                   <strong>Corporate Headquarters:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India (Near Lohia Kia Sales)
                 </div>
                 <div>
-                  <strong>Primary Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@collegevihar.com
+                  <strong>Primary Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@collegevihar.in
                 </div>
                 <div>
                   <strong>Support Hours:</strong> Monday to Saturday: 9:30 AM to 6:30 PM IST

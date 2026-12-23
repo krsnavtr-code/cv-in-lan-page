@@ -61,9 +61,9 @@ export default function AboutUsContent() {
               Official Email Addresses:
             </span>
             <div className="text-slate-800">
-              <a href="mailto:info@collegevihar.com" className="text-blue-700 hover:underline">info@collegevihar.com</a>
+              <a href="mailto:info@collegevihar.in" className="text-blue-700 hover:underline">info@collegevihar.in</a>
               {" • "}
-              <a href="mailto:support@collegevihar.com" className="text-blue-700 hover:underline">support@collegevihar.com</a>
+              <a href="mailto:support@collegevihar.in" className="text-blue-700 hover:underline">support@collegevihar.in</a>
             </div>
           </div>
           <div className="space-y-1">
@@ -78,8 +78,8 @@ export default function AboutUsContent() {
             <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
               Official Website:
             </span>
-            <a href="https://collegevihar.com" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-medium hover:underline">
-              https://collegevihar.com
+            <a href="https://collegevihar.in" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-medium hover:underline">
+              https://collegevihar.in
             </a>
           </div>
         </div>

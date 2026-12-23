@@ -66,8 +66,8 @@ export default function CompliantFooter({
                 <span>•</span>
                 <span>
                   Email:{" "}
-                  <a href="mailto:info@collegevihar.com" className={`${isDark ? "text-blue-400" : "text-blue-700 font-medium"} hover:underline`}>
-                    info@collegevihar.com
+                  <a href="mailto:info@collegevihar.in" className={`${isDark ? "text-blue-400" : "text-blue-700 font-medium"} hover:underline`}>
+                    info@collegevihar.in
                   </a>
                 </span>
                 <span>•</span>
@@ -133,7 +133,7 @@ export default function CompliantFooter({
             <ul className={`space-y-1.5 text-xs ${isDark ? "text-slate-400" : "text-slate-600"}`}>
               <li>
                 <a
-                  href="https://onlinemanipalmba.collegevihar.com"
+                  href="https://onlinemanipalmba.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Online Manipal MBA (MUJ)
@@ -141,7 +141,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://onlinemanipalmca.collegevihar.com"
+                  href="https://onlinemanipalmca.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Online Manipal MCA (MUJ)
@@ -149,7 +149,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://onlinemanipalbba.collegevihar.com"
+                  href="https://onlinemanipalbba.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Online Manipal BBA (MUJ)
@@ -157,7 +157,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://amityonlinemba.collegevihar.com"
+                  href="https://amityonlinemba.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Amity University Online MBA
@@ -165,7 +165,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://amityonlinemca.collegevihar.com"
+                  href="https://amityonlinemca.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Amity University Online MCA
@@ -173,7 +173,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://amityonlinebba.collegevihar.com"
+                  href="https://amityonlinebba.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   Amity University Online BBA
@@ -181,7 +181,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://ignouonlinemba.collegevihar.com"
+                  href="https://ignouonlinemba.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   IGNOU Online MBA Advisory
@@ -189,7 +189,7 @@ export default function CompliantFooter({
               </li>
               <li>
                 <a
-                  href="https://ignouonlinemca.collegevihar.com"
+                  href="https://ignouonlinemca.collegevihar.in"
                   className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
                 >
                   IGNOU Online MCA Advisory

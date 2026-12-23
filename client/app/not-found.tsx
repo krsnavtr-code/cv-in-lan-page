@@ -12,7 +12,7 @@ export default function NotFound() {
           This portal only serves dedicated university program subdomains.
           Please visit using a valid subdomain (e.g.{" "}
           <code className="bg-slate-100 text-[#1565c0] px-2 py-0.5 rounded-md font-mono text-xs">
-            amityonlinemba.collegevihar.com
+            amityonlinemba.collegevihar.in
           </code>
           ).
         </p>
