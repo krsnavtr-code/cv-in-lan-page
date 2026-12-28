@@ -1,6 +1,6 @@
 const db = require("../config/db");
 const { sendLeadNotificationToAdmin } = require("../services/mailService");
-const { pushToGenlead } = require("../services/genleadService");
+const { sendLeadToGenLead } = require("../services/genleadService");
 
 exports.captureLead = async (req, res) => {
   const {
@@ -82,22 +82,23 @@ exports.captureLead = async (req, res) => {
     }).catch((mailErr) => {
       console.error("[MAIL ASYNC ERROR]:", mailErr.message);
     });
-    // 3. Dispatch real-time lead push to Genlead CRM (Org ID: 2)
-    pushToGenlead({
+
+    // Dispatch lead to GenLead Universal Lead Capture API
+    sendLeadToGenLead({
       name: name.trim(),
       email: email.trim(),
       phone: phone.trim(),
       course: program || specialisation || qualification || cleanSubdomain || "College Vihar Degree",
       subdomain: cleanSubdomain,
       university: university ? university.trim() : null,
-      specialisation: specialisation ? specialisation.trim() : null,
-      qualification: qualification ? qualification.trim() : null,
-      state: state ? state.trim() : null,
-      source: source || "CollegeVihar Landing Page",
-      lead_type: "Landing Page Lead",
       landing_page: req.headers.referer || `/${cleanSubdomain}`,
+      utm_source: req.body.utm_source || req.query.utm_source || null,
+      utm_medium: req.body.utm_medium || req.query.utm_medium || null,
+      utm_campaign: req.body.utm_campaign || req.query.utm_campaign || null,
+      gclid: req.body.gclid || req.query.gclid || null,
+      fbclid: req.body.fbclid || req.query.fbclid || null,
     }).catch((syncErr) => {
-      console.error("[GENLEAD SYNC ASYNC ERROR]:", syncErr.message);
+      console.error("[GENLEAD CAPTURE ASYNC ERROR]:", syncErr.message);
     });
 
     return res.status(201).json({
