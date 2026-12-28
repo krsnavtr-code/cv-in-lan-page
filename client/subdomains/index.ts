@@ -31,9 +31,6 @@ import IgnouOnlineMcaPage from "./ignouonlinemca/page";
 import IgnouOnlineMcaThankYou from "./ignouonlinemca/thank-you";
 import { metadata as ignouOnlineMcaMetadata } from "./ignouonlinemca/metadata";
 
-import IimsrLandingPage from "./iimsr/page";
-import IimsrThankYou from "./iimsr/thank-you";
-import { metadata as iimsrMetadata } from "./iimsr/metadata";
 
 import GlaOnlineMcaPage from "./glaonlinemca/page";
 import GlaOnlineMcaThankYou from "./glaonlinemca/thank-you";
@@ -134,16 +131,6 @@ export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
     Component: GlaOnlineMcaPage,
     ThankYouComponent: GlaOnlineMcaThankYou,
     metadata: glaOnlineMcaMetadata,
-  },
-  iimsr: {
-    Component: IimsrLandingPage,
-    ThankYouComponent: IimsrThankYou,
-    metadata: iimsrMetadata,
-  },
-  iimsradmissions: {
-    Component: IimsrLandingPage,
-    ThankYouComponent: IimsrThankYou,
-    metadata: iimsrMetadata,
   },
   amityonlinemba: {
     Component: AmityOnlineMbaPage,
