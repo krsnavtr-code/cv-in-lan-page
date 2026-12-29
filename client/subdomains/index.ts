@@ -31,6 +31,10 @@ import IgnouOnlineMcaPage from "./ignouonlinemca/page";
 import IgnouOnlineMcaThankYou from "./ignouonlinemca/thank-you";
 import { metadata as ignouOnlineMcaMetadata } from "./ignouonlinemca/metadata";
 
+import IgnouOnlineBbaPage from "./ignouonlinebba/page";
+import IgnouOnlineBbaThankYou from "./ignouonlinebba/thank-you";
+import { metadata as ignouOnlineBbaMetadata } from "./ignouonlinebba/metadata";
+
 
 import GlaOnlineMcaPage from "./glaonlinemca/page";
 import GlaOnlineMcaThankYou from "./glaonlinemca/thank-you";
@@ -171,6 +175,11 @@ export const SUBDOMAIN_REGISTRY: Record<string, SubdomainModule> = {
     Component: IgnouOnlineMcaPage,
     ThankYouComponent: IgnouOnlineMcaThankYou,
     metadata: ignouOnlineMcaMetadata,
+  },
+  ignouonlinebba: {
+    Component: IgnouOnlineBbaPage,
+    ThankYouComponent: IgnouOnlineBbaThankYou,
+    metadata: ignouOnlineBbaMetadata,
   },
 };
 
