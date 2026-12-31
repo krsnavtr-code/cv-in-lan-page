@@ -14,22 +14,14 @@ export default function AmityOnlineMcaThankYou({
       <header className="bg-[#1b325e] shadow-md">
         <div className="w-[min(1160px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Link href="/" className="flex items-center">
-              <img
-                src="/images/amity-logo.jpg"
-                alt="Amity University Online"
-                className="h-9 sm:h-10 w-auto object-contain rounded-md"
-              />
-            </Link>
-            <div className="h-7 w-px bg-white/20 hidden sm:block"></div>
-            <div className="hidden sm:flex flex-col">
-              <span className="text-xs font-black text-white leading-tight">
+            <Link href="/" className="flex flex-col">
+              <span className="text-base sm:text-lg font-black text-white leading-tight">
                 College<span className="text-[#ffd24a]">Vihar</span>
               </span>
               <span className="text-[10px] text-[#ffd24a] font-bold">
                 Independent Counselling Platform
               </span>
-            </div>
+            </Link>
           </div>
           <Link
             href="/"

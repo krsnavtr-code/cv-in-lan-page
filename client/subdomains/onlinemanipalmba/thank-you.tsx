@@ -16,25 +16,11 @@ export default function OnlineManipalMbaThankYou({
       <header className="bg-white border-b border-[#eae6f5] shadow-xs">
         <div className="w-[min(1160px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Link href="/" className="flex items-center gap-2">
-              <Image
-                src="/images/MUJ-logo.webp"
-                alt="Manipal University Jaipur"
-                width={160}
-                height={45}
-                className="h-8 sm:h-9 w-auto object-contain"
-                priority
-              />
-            </Link>
-            <div className="h-7 w-px bg-slate-200 hidden sm:block"></div>
-            <div className="hidden sm:flex flex-col">
-              <span className="text-xs font-black leading-tight">
+            <Link href="/" className="flex flex-col">
+              <span className="text-base sm:text-lg font-black leading-tight">
                 <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
               </span>
-              <span className="text-[10px] text-emerald-700 font-bold">
-                Authorized Admission Partner
-              </span>
-            </div>
+            </Link>
           </div>
           <Link
             href="/"

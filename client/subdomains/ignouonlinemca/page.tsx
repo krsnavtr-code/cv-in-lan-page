@@ -117,7 +117,7 @@ export default function IgnouOnlineMcaPage({
     {
       num: "03",
       badge: "Unbeatable ROI",
-      title: "Ultra-Affordable Fee (₹17,000/Sem)",
+      title: "Ultra-Affordable Fee (₹12,700/Sem)",
       desc: "Total 2-year programme fee is only ₹68,000. Save over ₹1.5 - ₹2 Lakhs compared to expensive private university online MCA courses.",
     },
     {
@@ -287,7 +287,7 @@ export default function IgnouOnlineMcaPage({
     },
     {
       q: "What is the fee structure for IGNOU Online MCA?",
-      a: "The programme fee is ₹17,000 per semester across 4 semesters, totaling ₹68,000 for the full two-year degree. A nominal registration fee and university examination fees (paid per semester form) apply separately. This is by far the most affordable AICTE-approved MCA in India.",
+      a: "The programme fee is ₹12,700 per semester across 4 semesters, totaling ₹50,800 for the full two-year degree. A nominal registration fee and university examination fees (paid per semester form) apply separately.",
     },
     {
       q: "Who is eligible for IGNOU Online MCA?",
@@ -350,17 +350,8 @@ export default function IgnouOnlineMcaPage({
           {/* Header Bar */}
           <header className="min-h-[76px] sm:min-h-[82px] bg-gradient-to-r from-[#06192f] via-[#0b274c] to-[#12365e] rounded-[22px] sm:rounded-[26px] px-4 sm:px-7 py-3 flex items-center justify-between shadow-[0_20px_46px_rgba(7,26,54,0.18)] border border-white/10">
             <div className="flex items-center gap-3 sm:gap-4">
-              <Image
-                src="/images/ignou-logo.png"
-                alt="IGNOU - The People's University"
-                width={260}
-                height={58}
-                className="h-9 sm:h-[48px] w-auto object-contain brightness-0 invert"
-                priority
-              />
-              <div className="h-8 w-px bg-white/20 hidden sm:block"></div>
-              <div className="hidden sm:flex flex-col">
-                <span className="text-xs font-black text-white leading-tight tracking-wide">
+              <div className="flex flex-col">
+                <span className="text-base sm:text-lg font-black text-white leading-tight tracking-wide">
                   College<span className="text-[#f4c64b]">Vihar</span>
                 </span>
                 <span className="text-[10px] text-[#ffd56b] font-semibold">
@@ -385,12 +376,9 @@ export default function IgnouOnlineMcaPage({
             </div>
           </header>
 
-          {/* Admission Urgency Marquee Banner */}
+          {/* Programme Information Strip */}
           <div className="mt-3.5 bg-gradient-to-r from-[#f4c64b] via-[#ffe596] to-[#f4c64b] rounded-2xl py-2.5 sm:py-3 px-4 text-center font-black text-[#152336] text-xs sm:text-sm tracking-wide shadow-[0_8px_18px_rgba(243,198,75,0.18)] border border-[#e2b132] flex items-center justify-center gap-2">
-            <span className="inline-block px-2 py-0.5 rounded bg-[#10243d] text-white text-[10px] uppercase font-bold tracking-wider">
-              2027 Admission Cycle
-            </span>
-            <span>IGNOU ONLINE MCA (MCAOL) ADMISSIONS & COUNSELLING ACTIVE • LIMITED CYCLE SEATS</span>
+            <span>IGNOU MCA • PROGRAMME INFORMATION &amp; ADMISSION GUIDANCE</span>
           </div>
 
           {/* HERO SECTION CONTAINER */}
@@ -400,7 +388,7 @@ export default function IgnouOnlineMcaPage({
               <div>
                 <div className="flex flex-wrap items-center gap-2 mb-3 sm:mb-4">
                   <span className="inline-flex items-center gap-1.5 text-[#ffe296] text-xs font-black tracking-wider uppercase bg-white/10 px-3 py-1 rounded-full border border-white/15">
-                    <span>🏛️</span> IGNOU • SOCIS
+                    <span>🏛️</span> Independent MCA Counselling
                   </span>
                   <span className="inline-flex items-center gap-1 text-emerald-300 text-xs font-bold bg-emerald-500/15 px-3 py-1 rounded-full border border-emerald-400/20">
                     <span>✓</span> AICTE & UGC-DEB Entitled
@@ -415,14 +403,14 @@ export default function IgnouOnlineMcaPage({
                 </h1>
 
                 <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#d7e5f5] max-w-[640px] mb-6 font-normal">
-                  Earn an AICTE-approved Master of Computer Applications from India&apos;s premier Central University. Master Artificial Intelligence, Cloud Computing, Full-Stack Architecture, and Big Data at just <strong>₹17,000 per semester</strong>.
+                  Explore programme information, understand the admission process and get independent guidance on eligibility, fees and next steps. Check the subject and mathematics requirements carefully before applying.
                 </p>
 
                 {/* Hero Feature Quick Bullets */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-7 text-xs sm:text-sm text-slate-200">
                   <div className="flex items-center gap-2 bg-white/[0.06] p-2.5 rounded-xl border border-white/10">
                     <span className="text-[#f5c84b] text-base">✦</span>
-                    <span><strong>₹17,000/Sem</strong> (Total ₹68,000 only)</span>
+                    <span><strong>₹12,700/Sem</strong> (Total ₹50,800 only)</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/[0.06] p-2.5 rounded-xl border border-white/10">
                     <span className="text-[#f5c84b] text-base">✦</span>
@@ -792,19 +780,19 @@ export default function IgnouOnlineMcaPage({
                 <div className="space-y-3 mb-6">
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 1 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 2 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 3 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                   <div className="flex justify-between items-center py-2.5 border-b border-[#e2eaf4] text-xs sm:text-sm">
                     <span className="font-semibold text-[#44566c]">Semester 4 Fee</span>
-                    <strong className="text-[#071a36]">₹17,000</strong>
+                    <strong className="text-[#071a36]">₹12,700</strong>
                   </div>
                 </div>
               </div>
@@ -1293,6 +1281,41 @@ export default function IgnouOnlineMcaPage({
       </section>
 
       {/* 13. COMPLIANT FOOTER */}
+      {/* IMPORTANT DISCLOSURE & POLICIES */}
+      <section className="py-10 sm:py-14 bg-white border-t border-[#e1e8f0]">
+        <div className="max-w-[920px] mx-auto px-4 sm:px-6 space-y-6">
+          <div className="bg-[#fff9e9] border border-[#edd48b] border-l-4 border-l-[#d6ad3d] rounded-xl p-4 sm:p-5 text-xs sm:text-sm text-[#38475b] leading-relaxed">
+            <strong className="text-[#101f31]">Important disclosure:</strong> This website is operated by CollegeVihar as an independent education guidance and information support provider. It is not owned, operated, controlled, endorsed or affiliated with Indira Gandhi National Open University (IGNOU), and is not an official IGNOU admission centre or authorised representative. IGNOU alone is responsible for programme delivery, eligibility decisions, admission, enrolment, fees, examinations, certification and award of degrees. No admission or placement is guaranteed.
+          </div>
+
+          <div className="space-y-4 text-xs sm:text-sm text-[#36475b] leading-relaxed">
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Privacy Policy</h2>
+              <p className="mb-2">
+                This page is operated by CollegeVihar. Information entered in the enquiry form is used to respond to your request and provide the programme guidance you asked for.
+              </p>
+              <p>
+                CollegeVihar does not sell enquiry data. You can request correction, deletion or cessation of follow-up messages by emailing <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a>.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Terms of Use</h2>
+              <p>
+                Website content is for general information only and is not an admission offer, application, counselling decision or guarantee. Users should independently verify all information with IGNOU before making payments or decisions. Use of this website does not create an agency, partnership or university relationship. CollegeVihar does not collect IGNOU programme fees through this page.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Contact &amp; business information</h2>
+              <p className="font-bold text-[#0a2341]">CollegeVihar</p>
+              <p>Phone / WhatsApp: <a href={`tel:${PHONE_NUMBER}`} className="text-[#155d99] underline">{PHONE_NUMBER}</a></p>
+              <p>Email: <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <CompliantFooter
         universityName="IGNOU (Indira Gandhi National Open University)"
         universityShortName="IGNOU"

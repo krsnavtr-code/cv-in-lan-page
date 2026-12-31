@@ -158,7 +158,7 @@ export default function RootHomePage() {
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight leading-[1.12]">
-              India&apos;s Trusted Higher Education Advisory &amp; Authorized Admission Partner
+              India&apos;s Trusted Higher Education Advisory
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">

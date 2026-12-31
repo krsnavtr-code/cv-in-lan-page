@@ -116,9 +116,6 @@ export default function AboutUsContent() {
               <h4 className="font-bold text-amber-950 text-base">
                 Amity University Online
               </h4>
-              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
-                Authorized Admission Partner
-              </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
               <strong>CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner</strong> for Amity University Online programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with Amity University Online.

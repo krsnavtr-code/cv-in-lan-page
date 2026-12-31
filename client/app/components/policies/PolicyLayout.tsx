@@ -69,7 +69,7 @@ export default function PolicyLayout({
                   <span className="text-[10px] font-semibold text-emerald-600">
                     {universityContext.relationship === "ignou"
                       ? "Independent Student Guidance Partner"
-                      : "Authorized Admission Partner"}
+                      : ""}
                   </span>
                 </div>
               </>

@@ -308,27 +308,13 @@ export default function OnlineManipalMcaPage({
       {/* 1. CLEAN WHITE NAVBAR (Matching onlinemanipalmba) */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#eae6f5] shadow-[0_2px_12px_rgba(30,23,66,0.04)]">
         <div className="w-[min(1220px,94%)] mx-auto h-[72px] flex items-center justify-between gap-4">
-          {/* Brand Logo & Authorized Partner Branding */}
+          {/* Brand Identity */}
           <div className="flex items-center gap-3">
-            <a href="#top" className="flex items-center gap-2.5 group">
-              <Image
-                src="/images/MUJ-logo.webp"
-                alt="Manipal University Jaipur"
-                width={180}
-                height={50}
-                className="h-9 sm:h-10 w-auto object-contain"
-                priority
-              />
-            </a>
-            <div className="h-7 w-px bg-slate-200 hidden sm:block"></div>
-            <div className="hidden sm:flex flex-col">
-              <span className="text-xs font-black leading-tight">
+            <a href="#top" className="flex flex-col">
+              <span className="text-base sm:text-lg font-black leading-tight">
                 <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
               </span>
-              <span className="text-[10px] text-emerald-700 font-bold">
-                Authorized Admission Partner
-              </span>
-            </div>
+            </a>
           </div>
 
           {/* Desktop Navigation Links */}
@@ -414,20 +400,8 @@ export default function OnlineManipalMcaPage({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             {/* Left Content Column (7 cols) */}
             <div className="lg:col-span-7">
-              {/* Badges: MUJ Logo line & QS Rated 5-Star */}
+              {/* Badges: QS Rated 5-Star */}
               <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-4">
-                {/* Manipal University Jaipur Badge */}
-                <div className="flex items-center py-1 px-2.5 rounded-lg bg-white/80 border border-white/90 backdrop-blur-xs shadow-2xs">
-                  <Image
-                    src="/images/MUJ-logo.webp"
-                    alt="Manipal University Jaipur"
-                    width={150}
-                    height={42}
-                    className="h-7 sm:h-8 w-auto object-contain"
-                    priority
-                  />
-                </div>
-
                 {/* QS 5-Star Badge */}
                 <div className="inline-flex items-center gap-1.5 py-1 px-3 rounded-lg bg-white/60 border border-white/80 backdrop-blur-xs">
                   <div className="w-5 h-5 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center text-[10px] font-black border border-amber-300">

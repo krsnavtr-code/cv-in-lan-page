@@ -248,6 +248,8 @@ export default function IgnouOnlineMbaPage({
     },
   ];
 
+  const PHONE_NUMBER = "9266585858"
+
   return (
     <div className="min-h-screen bg-[#f5f8fc] text-[#12233b] font-sans antialiased selection:bg-[#f3c64b] selection:text-[#071a36]">
       {/* Top Compliance Bar */}
@@ -273,17 +275,8 @@ export default function IgnouOnlineMbaPage({
           {/* Header Bar */}
           <header className="min-h-[76px] sm:min-h-[82px] bg-gradient-to-r from-[#06192f] to-[#103963] rounded-[22px] sm:rounded-[26px] px-4 sm:px-6 py-3 flex items-center justify-between shadow-[0_20px_46px_rgba(7,26,54,0.16)] border border-white/10">
             <div className="flex items-center gap-3">
-              <Image
-                src="/images/ignou-logo.png"
-                alt="IGNOU - The People's University"
-                width={260}
-                height={58}
-                className="h-8 sm:h-[46px] w-auto object-contain brightness-0 invert"
-                priority
-              />
-              <div className="h-7 w-px bg-white/20 hidden sm:block"></div>
-              <div className="hidden sm:flex flex-col">
-                <span className="text-xs font-black text-white leading-tight">
+              <div className="flex flex-col">
+                <span className="text-base sm:text-lg font-black text-white leading-tight">
                   College<span className="text-[#f4c64b]">Vihar</span>
                 </span>
                 <span className="text-[10px] text-[#ffd56b] font-bold">
@@ -307,9 +300,9 @@ export default function IgnouOnlineMbaPage({
             </div>
           </header>
 
-          {/* Admission Cycle Notification Strip */}
+          {/* Programme Information Strip */}
           <div className="mt-3.5 bg-gradient-to-r from-[#f4c64b] via-[#ffe69a] to-[#f4c64b] rounded-2xl py-2.5 sm:py-3 px-4 text-center font-extrabold text-[#18263b] text-xs sm:text-sm tracking-wide shadow-[0_8px_18px_rgba(243,198,75,0.16)] border border-[#e5b63b]">
-            JANUARY 2027 ADMISSION CYCLE • MBA ENQUIRIES & GUIDANCE OPEN
+            IGNOU MBA • PROGRAMME INFORMATION &amp; ADMISSION GUIDANCE
           </div>
 
           {/* Hero Section */}
@@ -318,7 +311,7 @@ export default function IgnouOnlineMbaPage({
               {/* Left Column: Headlines & Stats */}
               <div>
                 <div className="inline-flex items-center gap-2 text-[#ffe296] text-xs sm:text-sm font-black tracking-wider uppercase mb-3 sm:mb-4 bg-white/10 px-3 py-1 rounded-full border border-white/15">
-                  <span>🎓</span> IGNOU • School of Management Studies
+                  <span>🎓</span> MBA • OPEN DISTANCE LEARNING
                 </div>
 
                 <h1 className="text-3xl sm:text-5xl lg:text-[58px] font-black leading-[1.08] sm:leading-[1.02] tracking-tight mb-4 sm:mb-5">
@@ -329,7 +322,7 @@ export default function IgnouOnlineMbaPage({
                 </h1>
 
                 <p className="text-sm sm:text-base lg:text-lg leading-relaxed text-[#dbe8f7] max-w-[650px] mb-6 sm:mb-8 font-normal">
-                  Explore the recognized IGNOU Online MBA programme with flexible learning, an AICTE-recognised management curriculum, and an affordable fee structure designed for fresh graduates and working personnel.
+                  Explore programme information, understand the admission process and get independent guidance on eligibility, fees and next steps. Verify current details on IGNOU’s official website before applying.
                 </p>
 
                 {/* Hero CTAs */}
@@ -376,11 +369,11 @@ export default function IgnouOnlineMbaPage({
                     Get MBA Details
                   </h2>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
-                    Free Counselling
+                    Independent Guidance
                   </span>
                 </div>
                 <p className="text-xs sm:text-sm text-[#637289] mb-5 leading-normal">
-                  Share your details and our admission support team will help you with eligibility, fees, and the application process.
+                  Share your details to request information about the programme, eligibility and the official application process.
                 </p>
 
                 <form onSubmit={handleLeadSubmit} className="space-y-3">
@@ -764,6 +757,48 @@ export default function IgnouOnlineMbaPage({
             >
               Get Admission Guidance →
             </button>
+          </div>
+        </div>
+      </section>
+
+      {/* 9.5 IMPORTANT DISCLOSURE & POLICIES */}
+      <section className="py-10 sm:py-14 bg-white border-t border-[#e1e8f0]">
+        <div className="max-w-[920px] mx-auto px-4 sm:px-6 space-y-6">
+          <div className="bg-[#fff9e9] border border-[#edd48b] border-l-4 border-l-[#d6ad3d] rounded-xl p-4 sm:p-5 text-xs sm:text-sm text-[#38475b] leading-relaxed">
+            <strong className="text-[#101f31]">Important disclosure:</strong> This website is operated by CollegeVihar as an independent education information and guidance service. It is not owned, operated, endorsed, affiliated with or authorised by IGNOU. The IGNOU name is used only to identify the university and programme being discussed. IGNOU is responsible for admissions, academic delivery, examinations, university fees and award of qualifications. No admission or placement is guaranteed.
+          </div>
+
+          <div className="space-y-4 text-xs sm:text-sm text-[#36475b] leading-relaxed">
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Privacy Policy</h2>
+              <p className="mb-2">
+                This page is operated by CollegeVihar. When you submit an enquiry, your name, mobile number, optional email address and qualification are used to respond to your request and provide the programme guidance you asked for.
+              </p>
+              <p>
+                CollegeVihar does not sell enquiry data. You can request correction, deletion or cessation of follow-up messages by emailing <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a>.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Terms &amp; Conditions</h2>
+              <p>
+                Website content is general information and independent guidance, not an official university communication. Programme details, eligibility, fees and dates may change; the current IGNOU prospectus and official notices take precedence. Enquiry submission is not an application to IGNOU. CollegeVihar does not make admission decisions, issue IGNOU qualifications or guarantee eligibility, admission, results, jobs or placement. University applications and fees must be handled through official IGNOU channels. CollegeVihar does not collect university fees through this page.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Disclaimer</h2>
+              <p>
+                CollegeVihar is an independent guidance service and does not claim partnership, agency, study-centre status, affiliation, endorsement or authorisation from IGNOU. No IGNOU logo or official seal is used on this page. References to IGNOU identify the university and programme only. Please verify all information directly with the university.
+              </p>
+            </div>
+
+            <div>
+              <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Contact &amp; business information</h2>
+              <p className="font-bold text-[#0a2341]">CollegeVihar</p>
+              <p>Phone / WhatsApp: <a href={`tel:${PHONE_NUMBER}`} className="text-[#155d99] underline">{PHONE_NUMBER}</a></p>
+              <p>Email: <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a></p>
+            </div>
           </div>
         </div>
       </section>

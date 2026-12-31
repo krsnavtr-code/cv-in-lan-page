@@ -27,9 +27,6 @@ export default function OnlineManipalMcaThankYou({
               <span className="text-xs font-black leading-tight">
                 <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
               </span>
-              <span className="text-[10px] text-emerald-400 font-bold">
-                Authorized Admission Partner
-              </span>
             </div>
           </div>
           <Link

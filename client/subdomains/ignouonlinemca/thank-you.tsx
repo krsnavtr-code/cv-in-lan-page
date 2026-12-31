@@ -17,23 +17,13 @@ export default function IgnouOnlineMcaThankYou({
       {/* Top Header */}
       <header className="bg-gradient-to-r from-[#06192f] via-[#0b274c] to-[#103963] shadow-md border-b border-white/10">
         <div className="w-[min(1160px,92%)] mx-auto h-[74px] flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3">
-            <Image
-              src="/images/ignou-logo.png"
-              alt="IGNOU - The People’s University"
-              width={220}
-              height={50}
-              className="h-10 sm:h-12 w-auto object-contain brightness-0 invert"
-              priority
-            />
-            <div className="hidden sm:flex flex-col border-l border-white/20 pl-3">
-              <span className="text-xs font-black text-white leading-tight">
-                College<span className="text-[#f4c64b]">Vihar</span>
-              </span>
+          <Link href="/" className="flex flex-col">
+            <span className="text-base sm:text-lg font-black text-white leading-tight">
+              College<span className="text-[#f4c64b]">Vihar</span>
+            </span>
               <span className="text-[10px] text-[#ffd56b] font-semibold">
                 Advisory & Guidance
               </span>
-            </div>
           </Link>
           <Link
             href="/"
