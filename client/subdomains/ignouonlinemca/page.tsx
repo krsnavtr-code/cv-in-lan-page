@@ -7,6 +7,8 @@ import CompliantFooter from "@/app/components/CompliantFooter";
 
 const WA_NUMBER = "919266585858";
 const DISPLAY_PHONE = "+919266585858";
+const PHONE_NUMBER = "9266585858"
+
 
 export default function IgnouOnlineMcaPage({
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -640,21 +642,19 @@ export default function IgnouOnlineMcaPage({
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8 p-1.5 bg-[#f1f5fa] rounded-2xl">
               <button
                 onClick={() => setEligibilityTab("cs")}
-                className={`py-3.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer ${
-                  eligibilityTab === "cs"
+                className={`py-3.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer ${eligibilityTab === "cs"
                     ? "bg-[#071a36] text-white shadow-md"
                     : "text-[#475971] hover:text-[#071a36]"
-                }`}
+                  }`}
               >
                 💻 BCA / B.Sc (CS/IT) / B.Tech CSE Grads
               </button>
               <button
                 onClick={() => setEligibilityTab("non-cs")}
-                className={`py-3.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer ${
-                  eligibilityTab === "non-cs"
+                className={`py-3.5 px-4 rounded-xl font-black text-xs sm:text-sm transition-all cursor-pointer ${eligibilityTab === "non-cs"
                     ? "bg-[#071a36] text-white shadow-md"
                     : "text-[#475971] hover:text-[#071a36]"
-                }`}
+                  }`}
               >
                 🎓 Non-CS Graduates (B.Sc / B.Com / B.A / Other Engg)
               </button>
@@ -899,11 +899,10 @@ export default function IgnouOnlineMcaPage({
               <button
                 key={sem.semester}
                 onClick={() => setActiveSemTab(idx)}
-                className={`px-5 py-3 rounded-2xl font-black text-xs sm:text-sm transition-all cursor-pointer ${
-                  activeSemTab === idx
+                className={`px-5 py-3 rounded-2xl font-black text-xs sm:text-sm transition-all cursor-pointer ${activeSemTab === idx
                     ? "bg-[#071a36] text-[#f4c64b] shadow-lg border border-[#071a36]"
                     : "bg-white text-[#455870] border border-[#dce5ef] hover:border-[#1762a7]"
-                }`}
+                  }`}
               >
                 {sem.semester}
               </button>
@@ -941,13 +940,12 @@ export default function IgnouOnlineMcaPage({
                     </h4>
                   </div>
                   <span
-                    className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0 ${
-                      course.type.includes("Lab")
+                    className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full shrink-0 ${course.type.includes("Lab")
                         ? "bg-purple-50 text-purple-700 border border-purple-200"
                         : course.type.includes("Capstone")
-                        ? "bg-amber-50 text-amber-900 border border-amber-200"
-                        : "bg-slate-100 text-slate-700"
-                    }`}
+                          ? "bg-amber-50 text-amber-900 border border-amber-200"
+                          : "bg-slate-100 text-slate-700"
+                      }`}
                   >
                     {course.type}
                   </span>
@@ -1194,11 +1192,10 @@ export default function IgnouOnlineMcaPage({
               return (
                 <div
                   key={index}
-                  className={`rounded-2xl border transition-all ${
-                    isOpen
+                  className={`rounded-2xl border transition-all ${isOpen
                       ? "bg-[#f8fafc] border-[#337ab7] shadow-sm"
                       : "bg-white border-[#e4ecf4] hover:border-[#ccd9e7]"
-                  }`}
+                    }`}
                 >
                   <button
                     onClick={() => toggleFaq(index)}
@@ -1208,11 +1205,10 @@ export default function IgnouOnlineMcaPage({
                       {faq.q}
                     </span>
                     <span
-                      className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-black shrink-0 transition-transform ${
-                        isOpen
+                      className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-black shrink-0 transition-transform ${isOpen
                           ? "bg-[#071a36] text-[#f4c64b] rotate-180"
                           : "bg-[#eaf1f8] text-[#071a36]"
-                      }`}
+                        }`}
                     >
                       ▼
                     </span>

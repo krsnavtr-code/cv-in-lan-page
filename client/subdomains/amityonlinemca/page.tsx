@@ -116,43 +116,25 @@ export default function AmityOnlineMcaPage({
     <div className="min-h-screen bg-[#f5f7fb] text-[#17243a] font-['Inter',system-ui,-apple-system,sans-serif] antialiased overflow-x-hidden selection:bg-[#ffc21c] selection:text-[#071f58]">
       {/* 1. STICKY TOP HEADER WRAPPER */}
       <header className="sticky top-0 z-50 shadow-lg bg-[#1b325e]">
-        {/* TOP SCHOLARSHIP COUNTDOWN NOTIFICATION BAR */}
+        {/* TOP INFORMATION BAR */}
         <div className="bg-[#0b1f44] text-white py-1.5 px-3 text-xs sm:text-sm font-semibold border-b border-white/10">
           <div className="w-[min(1160px,94%)] mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-left">
             <div className="flex items-center gap-1.5 mx-auto lg:mx-0">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
               <span className="text-white/90 text-xs font-semibold">
-                Authorized Admission &amp; Marketing Partner: <strong className="text-white font-bold">CollegeVihar</strong>
+                <strong className="text-white font-bold">CollegeVihar</strong> • Independent Education Guidance &amp; Programme Information
               </span>
             </div>
-            <div className="flex flex-wrap items-center justify-center lg:justify-end gap-2 sm:gap-3 text-center mx-auto lg:mx-0">
-              <span className="text-white font-medium">
-                Get up to 45% merit-based scholarship on semester fee.{" "}
+            <div className="flex flex-wrap items-center justify-center lg:justify-end gap-2 text-center mx-auto lg:mx-0">
+              <span className="text-white/90 text-xs font-medium">
+                Check eligibility &amp; official university fee details.{" "}
                 <button
                   onClick={() => setIsModalOpen(true)}
                   className="text-[#ffd044] hover:underline font-bold ml-1 cursor-pointer inline-block"
                 >
-                  Apply Now.
+                  Enquire Now →
                 </button>
               </span>
-              <span className="hidden sm:inline text-white/50">|</span>
-              <div className="inline-flex items-center gap-1.5 font-mono font-bold text-xs whitespace-nowrap shrink-0 flex-nowrap">
-                <span className="border border-white/60 bg-white/5 rounded-full px-2.5 py-0.5 tracking-tight">
-                  {timeLeft.days} d
-                </span>
-                <span className="text-white/80 font-sans">:</span>
-                <span className="border border-white/60 bg-white/5 rounded-full px-2.5 py-0.5 tracking-tight">
-                  {timeLeft.hours} h
-                </span>
-                <span className="text-white/80 font-sans">:</span>
-                <span className="border border-white/60 bg-white/5 rounded-full px-2.5 py-0.5 tracking-tight">
-                  {timeLeft.minutes} m
-                </span>
-                <span className="text-white/80 font-sans">:</span>
-                <span className="border border-white/60 bg-white/5 rounded-full px-2.5 py-0.5 tracking-tight text-[#ffd044]">
-                  {timeLeft.seconds} s
-                </span>
-              </div>
             </div>
           </div>
         </div>
@@ -1285,9 +1267,10 @@ export default function AmityOnlineMcaPage({
                   Accelerate Into High-Paying Tech Leadership Roles
                 </h2>
                 <p className="text-xs sm:text-sm text-[#dce8fa] leading-relaxed">
-                  Amity Online highlights 100% placement assistance, 450+ hiring
-                  partners, and tech resume workshops connecting you with top
-                  software product and IT consulting firms.
+                  Amity Online provides career services, placement assistance,
+                  and tech resume workshops designed to support learners.
+                  Career outcomes depend on individual skills and employer
+                  requirements.
                 </p>
               </div>
 

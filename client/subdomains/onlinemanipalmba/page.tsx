@@ -532,7 +532,7 @@ export default function OnlineManipalMbaPage({
 
           <div className="flex items-center gap-2">
             <span>📅</span>
-            <span className="font-semibold">Last date of admission: 22nd Sep</span>
+            <span className="font-semibold">Programme Information &amp; Guidance</span>
           </div>
 
           <div className="flex items-center gap-2">
@@ -544,7 +544,7 @@ export default function OnlineManipalMbaPage({
 
           <div className="flex items-center gap-2">
             <span>🎓</span>
-            <span className="font-semibold">92% seats filled</span>
+            <span className="font-semibold">UGC-Entitled Online Degree</span>
           </div>
         </div>
       </div>
