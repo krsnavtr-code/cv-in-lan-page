@@ -2,7 +2,6 @@
 
 import { useState, useEffect, FormEvent } from "react";
 import { useRouter } from "next/navigation";
-import Image from "next/image";
 import CompliantFooter from "@/app/components/CompliantFooter";
 
 const WA_NUMBER = "919266585858";
