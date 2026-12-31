@@ -38,7 +38,7 @@ export const data = {
     "Free Coursera Enterprise Certifications",
     "Modern Curriculum in Marketing, Finance, HR & Analytics",
     "Placement Support & Internship Guidance",
-    "Affordable Semester Fees with 0% EMI",
+    "Affordable Semester-Wise Fees",
   ],
   stats: [
     { label: "Duration", value: "3 Years / 6 Sems" },

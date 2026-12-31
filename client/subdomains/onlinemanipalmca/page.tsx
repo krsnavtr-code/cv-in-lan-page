@@ -408,7 +408,7 @@ export default function OnlineManipalMcaPage({
                     ★
                   </div>
                   <span className="text-xs font-bold text-[#1e1742]">
-                    Rated 5-Star by QS
+                    UGC-Entitled Online Degree
                   </span>
                 </div>
 
@@ -499,7 +499,7 @@ export default function OnlineManipalMcaPage({
               <div className="bg-white rounded-[22px] p-6 sm:p-7 shadow-[0_18px_50px_rgba(30,23,66,0.08)] border border-white">
                 {/* Form Heading */}
                 <h3 className="font-serif text-center text-xl sm:text-[23px] text-[#1e1742] font-bold leading-tight mb-2.5">
-                  Join <span className="text-[#e85923]">200K+ Learners</span> Across India
+                  Join <span className="text-[#e85923]">Learners</span> Across India
                 </h3>
 
                 {/* Offer Pills */}
@@ -609,7 +609,7 @@ export default function OnlineManipalMcaPage({
             <span className="w-4 h-4 rounded-full bg-white/20 grid place-items-center text-[10px]">
               ⓘ
             </span>
-            <span>15% discount, limited period offer!</span>
+            <span>Flexible Semester-Wise Fee Structure</span>
           </div>
 
           <div className="flex items-center gap-2">
