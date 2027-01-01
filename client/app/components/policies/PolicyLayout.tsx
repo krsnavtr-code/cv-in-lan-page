@@ -30,7 +30,7 @@ export default function PolicyLayout({
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             <span className="font-medium text-slate-200">
-              CollegeVihar – Authorized Admission & Marketing Channel Partner
+              CollegeVihar Pvt. Ltd. – Independent Education Counselling Platform
             </span>
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-300">
@@ -54,7 +54,7 @@ export default function PolicyLayout({
                   <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
                 </span>
                 <span className="text-[10px] font-bold text-slate-500 tracking-wider uppercase">
-                  Admissions Advisory
+                  Education Counselling
                 </span>
               </div>
             </Link>
@@ -116,7 +116,7 @@ export default function PolicyLayout({
           <div className="flex items-center gap-4 text-xs text-slate-600 mt-4 pt-4 border-t border-slate-200">
             <span>Last Updated: <strong>{lastUpdated}</strong></span>
             <span>•</span>
-            <span>Entity: <strong>CollegeVihar (Educational Advisory Services)</strong></span>
+            <span>Entity: <strong>CollegeVihar Pvt. Ltd.</strong></span>
           </div>
         </div>
       </section>
@@ -139,7 +139,7 @@ export default function PolicyLayout({
                 <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
               </div>
               <p className="text-xs text-slate-400 mt-0.5">
-                Authorized Admission & Marketing Partner for Premier Universities
+                Independent Education Counselling & Information Platform
               </p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-4 font-semibold text-slate-300">
@@ -159,7 +159,7 @@ export default function PolicyLayout({
               <strong>Contact Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@collegevihar.in | <strong>Support:</strong> info@collegevihar.in
             </p>
             <p className="text-slate-400 pt-2">
-              © {new Date().getFullYear()} CollegeVihar. All rights reserved. CollegeVihar is an authorized admission counseling & marketing channel partner for Online Manipal and Amity University Online, and provides independent guidance for IGNOU programmes.
+              © {new Date().getFullYear()} CollegeVihar. All rights reserved. CollegeVihar Pvt. Ltd. is an independent education counselling and information platform. It is not a university and does not issue degrees.
             </p>
           </div>
         </div>

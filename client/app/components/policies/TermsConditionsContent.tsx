@@ -21,11 +21,11 @@ export default function TermsConditionsContent() {
           2. Nature of Services Provided by CollegeVihar
         </h2>
         <p className="mb-3">
-          CollegeVihar is a higher education advisory platform and authorized admissions guidance service. Our services include:
+          CollegeVihar is an independent education counselling and information platform operated by CollegeVihar Pvt. Ltd.. Our services include:
         </p>
         <ul className="list-disc pl-5 space-y-2 text-sm">
           <li>
-            <strong>Authorized Channel Partner Services:</strong> CollegeVihar acts as an authorized admission counseling &amp; digital marketing channel partner for accredited partner universities, including <strong>Online Manipal (Manipal University Jaipur)</strong> and <strong>Amity University Online</strong>.
+            <strong>Programme Information &amp; Guidance:</strong> CollegeVihar Pvt. Ltd. provides independent programme information, eligibility guidance, and application-process assistance for online degree programmes.
           </li>
           <li>
             <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>IGNOU (Indira Gandhi National Open University)</strong>, CollegeVihar provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
@@ -34,7 +34,7 @@ export default function TermsConditionsContent() {
             <strong>Free Counseling &amp; Comparison:</strong> Unbiased evaluation of program structures, duration, fee breakdowns, eligibility criteria, and career electives.
           </li>
           <li>
-            <strong>Fee &amp; EMI Assistance:</strong> Connecting eligible candidates with partner financial institutions for zero-cost installment payment options.
+            <strong>Fee &amp; EMI Assistance:</strong> Providing information on official university fee structures; all tuition and examination fees are payable directly through the respective university&apos;s official payment channels.
           </li>
         </ul>
       </div>
@@ -68,7 +68,7 @@ export default function TermsConditionsContent() {
           4. Intellectual Property Rights
         </h2>
         <p className="mb-3 text-sm">
-          The names, logos, trademarks, and emblems of <em>Manipal University Jaipur, Online Manipal, Amity University Online, and IGNOU</em> are the exclusive registered intellectual property of their respective university authorities. Their appearance on our landing pages is strictly in the capacity of authorized partner representation, fair educational identification, or program guidance.
+          The names, logos, trademarks, and emblems of <em>Manipal University Jaipur, Online Manipal, Amity University Online, and IGNOU</em> are the exclusive registered intellectual property of their respective university authorities. Their appearance on our landing pages is strictly for fair educational identification and programme guidance.
         </p>
         <p className="text-sm">
           All original textual content, layout designs, computational fee calculators, graphics, and proprietary software developed by CollegeVihar are the exclusive copyright of CollegeVihar. No portion may be reproduced without prior written permission.

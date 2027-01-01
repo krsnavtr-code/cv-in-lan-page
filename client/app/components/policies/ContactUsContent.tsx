@@ -42,7 +42,7 @@ export default function ContactUsContent() {
     <div className="space-y-10">
       <div>
         <h2 className="text-xl font-bold text-slate-900 mb-2">
-          Get in Touch with CollegeVihar Admissions Advisory
+          Get in Touch with CollegeVihar Pvt. Ltd. Counselling Team
         </h2>
         <p className="text-sm text-slate-600 leading-relaxed">
           Have questions about Online MBA, MCA, or BBA admissions, fee structures, university accreditations, or scholarship eligibility? Reach out to our verified education counselors or visit our corporate office in Noida.
@@ -141,7 +141,7 @@ export default function ContactUsContent() {
             Request an Immediate Callback
           </h3>
           <p className="text-xs text-slate-600 mb-5">
-            Fill this form and an authorized senior academic advisor will call you with verified information.
+            Fill this form and the CollegeVihar Pvt. Ltd. Education Counselling Team will contact you via phone or WhatsApp with programme information.
           </p>
 
           <form onSubmit={handleSubmit} className="space-y-3.5">

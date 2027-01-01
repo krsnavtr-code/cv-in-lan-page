@@ -10,10 +10,10 @@ export default function AboutUsContent() {
           1. About CollegeVihar
         </h2>
         <p className="mb-3">
-          <strong>CollegeVihar</strong> is one of India&apos;s premier educational consultancy and digital admission counseling platforms. We are dedicated to bridging the gap between ambitious learners and premier accredited universities offering flexible online and distance education degrees (including Online MBA, MCA, and BBA programmes).
+          <strong>CollegeVihar</strong> is an independent educational counselling and information platform operated by <strong>CollegeVihar Pvt. Ltd.</strong>. We are dedicated to bridging the gap between ambitious learners and premier accredited universities offering flexible online and distance education degrees (including Online MBA, MCA, and BBA programmes).
         </p>
         <p>
-          Headquartered in Noida, Uttar Pradesh, CollegeVihar has guided over 25,000+ working professionals, undergraduate aspirants, and international students towards UGC-DEB entitled higher education qualifications that empower their career growth.
+          Headquartered in Noida, Uttar Pradesh, CollegeVihar Pvt. Ltd. assists working professionals, undergraduate aspirants, and distance learners towards UGC-DEB entitled higher education qualifications that empower their career growth.
         </p>
       </div>
 
@@ -37,7 +37,7 @@ export default function AboutUsContent() {
               Nature of Business:
             </span>
             <span className="text-slate-800">
-              Higher Education Advisory, Admission Guidance &amp; Authorized University Channel Partner
+              Independent Education Counselling &amp; Programme Information Platform
             </span>
           </div>
           <div className="space-y-1 md:col-span-2">
@@ -102,11 +102,11 @@ export default function AboutUsContent() {
                 Online Manipal (Manipal University Jaipur - MUJ)
               </h4>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
-                Authorized Channel Partner
+                Education Counselling &amp; Guidance
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>CollegeVihar is an Authorized Admission &amp; Digital Marketing Channel Partner</strong> for Online Manipal programmes (MBA, MCA, BBA). In this capacity, our academic advisors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to Manipal University Jaipur.
+              <strong>CollegeVihar Pvt. Ltd.</strong> provides independent programme information and admission guidance for Online Manipal programmes (MBA, MCA, BBA). Our counsellors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to Manipal University Jaipur.
             </p>
           </div>
 
@@ -118,7 +118,7 @@ export default function AboutUsContent() {
               </h4>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>CollegeVihar is an Authorized Admission &amp; Marketing Channel Partner</strong> for Amity University Online programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with Amity University Online.
+              <strong>CollegeVihar Pvt. Ltd.</strong> provides independent programme information and admission guidance for Amity University Online programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with Amity University Online.
             </p>
           </div>
 
@@ -160,7 +160,7 @@ export default function AboutUsContent() {
           <li className="flex items-start gap-2.5">
             <span className="text-emerald-600 font-bold text-base">✓</span>
             <div>
-              <strong>0% Interest EMI Assistance:</strong> We connect applicants with authorized banking and NBFC partners to facilitate flexible, low-cost installment schemes.
+              <strong>Official Fee Payment Guidance:</strong> All tuition and examination fees are payable directly through the respective university&apos;s official payment channels.
             </div>
           </li>
           <li className="flex items-start gap-2.5">

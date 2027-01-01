@@ -21,7 +21,7 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
               Mandatory Statutory &amp; Institutional Disclosure
             </h3>
             <p className="text-xs sm:text-sm text-amber-900 leading-relaxed">
-              This webpage is operated by <strong>CollegeVihar</strong> (Higher Education Advisory &amp; Digital Admission Guidance Service). <strong>CollegeVihar is NOT a university, autonomous college, or degree-awarding entity.</strong> We operate as an educational consultancy and authorized admissions channel partner.
+              This webpage is operated by <strong>CollegeVihar</strong> (CollegeVihar Pvt. Ltd. – Independent Education Counselling &amp; Information Service). <strong>CollegeVihar is NOT a university, autonomous college, or degree-awarding entity.</strong> We operate strictly as an independent education counselling and information platform. We are not an official university admission portal.
             </p>
           </div>
         </div>
@@ -40,14 +40,14 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
                 A. Manipal University Jaipur (Online Manipal)
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
-                Authorized Marketing Channel Partner
+                Independent Education Guidance
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              CollegeVihar is an <strong>Authorized Admission Counseling &amp; Digital Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Manipal University Jaipur through the Online Manipal platform.
+              CollegeVihar Pvt. Ltd. provides <strong>independent programme information and admission guidance</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Manipal University Jaipur through the Online Manipal platform.
             </p>
             <p className="text-xs text-slate-500">
-              <em>Trademark notice:</em> Manipal, Manipal University Jaipur, Online Manipal, and associated brand crests are the exclusive registered trademarks of the Manipal Education Group. CollegeVihar uses these logos strictly in its authorized promotional and counseling capacity.
+              <em>Trademark notice:</em> Manipal, Manipal University Jaipur, Online Manipal, and associated brand crests are the exclusive registered trademarks of the Manipal Education Group. References to these names identify the university and programme only.
             </p>
           </div>
 
@@ -58,14 +58,14 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
                 B. Amity University Online
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
-                Authorized Enrollment Channel Partner
+                Independent Education Guidance
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              CollegeVihar is an <strong>Authorized Admission Guidance &amp; Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Amity University Online.
+              CollegeVihar Pvt. Ltd. provides <strong>independent programme information and admission guidance</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Amity University Online.
             </p>
             <p className="text-xs text-slate-500">
-              <em>Trademark notice:</em> Amity, Amity University, Amity Online, and associated logos belong solely to the Ritnand Balved Education Foundation / Amity University. Their use on CollegeVihar is strictly for authorized enrollment counseling.
+              <em>Trademark notice:</em> Amity, Amity University, Amity Online, and associated logos belong solely to the Ritnand Balved Education Foundation / Amity University. References to these names identify the university and programme only.
             </p>
           </div>
 

@@ -50,7 +50,7 @@ export default function PrivacyPolicyContent() {
           <li>To verify your eligibility for chosen online degree programs (such as Online MBA, MCA, BBA).</li>
           <li>To provide free, comprehensive academic counseling and guide you through the university admission process.</li>
           <li>
-            To transmit application details to <strong>authorized partner universities</strong> (specifically Online Manipal / Amity University Online) upon your explicit request and consent.
+            To transmit application details to the <strong>respective university</strong> upon your explicit request and consent.
           </li>
           <li>To send course brochures, fee schedules, scholarship opportunities, EMI payment guidelines, and important admission deadline alerts via Phone Call, WhatsApp, SMS, or Email.</li>
           <li>To enhance our portal functionality, optimize user experience, and ensure system security.</li>
@@ -71,7 +71,7 @@ export default function PrivacyPolicyContent() {
           4. Consent &amp; Communication Preferences
         </h2>
         <p className="mb-3">
-          By submitting your details on our enquiry forms, you expressly consent to receive academic advisory communications from CollegeVihar and its verified counselors via phone call, SMS, WhatsApp, and email, overriding any National Do Not Disturb (NDNC / DND) registration for this specific academic inquiry.
+          By submitting your details on our enquiry forms, you consent to receive programme information and counselling communications from CollegeVihar Pvt. Ltd. via phone call, WhatsApp, and email.
         </p>
         <p className="text-sm">
           You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:info@collegevihar.in" className="text-blue-700 underline font-semibold">info@collegevihar.in</a> or replying &quot;STOP&quot; to our WhatsApp messages.
@@ -112,7 +112,7 @@ export default function PrivacyPolicyContent() {
         </p>
         <div className="text-xs space-y-1.5 pt-1 text-slate-700">
           <div><strong>Designation:</strong> Data Protection &amp; Grievance Officer</div>
-          <div><strong>Organisation:</strong> CollegeVihar Educational Advisory</div>
+          <div><strong>Organisation:</strong> CollegeVihar Pvt. Ltd.</div>
           <div><strong>Office Address:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India</div>
           <div><strong>Direct Grievance Email:</strong> <a href="mailto:grievance@collegevihar.in" className="text-blue-700 underline font-medium">grievance@collegevihar.in</a> (copy to <a href="mailto:info@collegevihar.in" className="text-blue-700 underline font-medium">info@collegevihar.in</a>)</div>
           <div><strong>Helpline Number:</strong> +91 9266585858</div>
