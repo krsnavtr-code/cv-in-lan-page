@@ -437,7 +437,7 @@ export default function AmityOnlineMcaPage({
               <div className="w-full flex justify-center lg:justify-end">
                 <div className="w-full max-w-[420px] bg-white rounded-[24px] p-6 sm:p-7 shadow-2xl text-slate-900 border border-slate-100 mx-auto lg:mx-0">
                   <h2 className="text-lg sm:text-xl font-black text-[#0c2e64] leading-tight mb-4 text-center lg:text-left font-['Georgia',serif]">
-                    Next-Gen MCA with India's No. 1<br />
+                    Next-Gen MCA with UGC-Entitled<br />
                     Online University
                   </h2>
 
@@ -539,7 +539,7 @@ export default function AmityOnlineMcaPage({
             </div>
             <div className="bg-white border border-[#e9edf3] rounded-[19px] p-5 text-center shadow-[0_10px_28px_rgba(20,35,60,0.06)]">
               <strong className="block text-2xl sm:text-3xl font-black text-[#1b325e]">
-                450+
+                Leading
               </strong>
               <span className="block mt-1 text-[#687385] text-xs sm:text-sm font-medium">
                 Tech Hiring Partners

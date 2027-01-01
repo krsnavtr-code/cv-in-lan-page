@@ -45,7 +45,7 @@ const PARTNER_PROGRAMS = [
         name: "Amity Online MBA",
         url: "https://amityonlinemba.collegevihar.in",
         desc: "Globally accredited (WASC, QS Ranked) online MBA with Harvard Business Publishing simulations.",
-        fees: "₹1,99,000 Total (Scholarships up to 45%)",
+        fees: "₹2,07,000 Total (One-Time Payment)",
       },
       {
         name: "Amity Online MCA",

@@ -74,7 +74,7 @@ export default function PrivacyPolicyContent() {
           By submitting your details on our enquiry forms, you expressly consent to receive academic advisory communications from CollegeVihar and its verified counselors via phone call, SMS, WhatsApp, and email, overriding any National Do Not Disturb (NDNC / DND) registration for this specific academic inquiry.
         </p>
         <p className="text-sm">
-          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:info@collegevihar.com" className="text-blue-700 underline font-semibold">info@collegevihar.com</a> or replying &quot;STOP&quot; to our WhatsApp messages.
+          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:info@collegevihar.in" className="text-blue-700 underline font-semibold">info@collegevihar.in</a> or replying &quot;STOP&quot; to our WhatsApp messages.
         </p>
       </div>
 

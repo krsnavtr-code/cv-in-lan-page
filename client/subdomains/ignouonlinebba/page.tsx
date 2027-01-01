@@ -775,7 +775,7 @@ export default function IgnouOnlineBbaPage({
                 This page is operated by CollegeVihar. Information entered in the enquiry form is used to respond to your request and provide the programme guidance you asked for.
               </p>
               <p>
-                CollegeVihar does not sell enquiry data. You can request correction, deletion or cessation of follow-up messages by emailing <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a>.
+                CollegeVihar does not sell enquiry data. You can request correction, deletion or cessation of follow-up messages by emailing <a href="mailto:info@collegevihar.in" className="text-[#155d99] underline">info@collegevihar.in</a>.
               </p>
             </div>
 
@@ -790,7 +790,7 @@ export default function IgnouOnlineBbaPage({
               <h2 className="text-lg sm:text-xl font-black text-[#0a2341] mb-2">Contact &amp; business information</h2>
               <p className="font-bold text-[#0a2341]">CollegeVihar</p>
               <p>Phone / WhatsApp: <a href={`tel:${PHONE_NUMBER}`} className="text-[#155d99] underline">{PHONE_NUMBER}</a></p>
-              <p>Email: <a href="mailto:info@collegevihar.com" className="text-[#155d99] underline">info@collegevihar.com</a></p>
+              <p>Email: <a href="mailto:info@collegevihar.in" className="text-[#155d99] underline">info@collegevihar.in</a></p>
             </div>
           </div>
         </div>

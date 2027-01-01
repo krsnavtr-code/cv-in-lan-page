@@ -447,7 +447,7 @@ export default function AmityOnlineMbaPage({
               <div className="w-full flex justify-center lg:justify-end">
                 <div className="w-full max-w-[420px] bg-white rounded-[24px] p-6 sm:p-7 shadow-2xl text-slate-900 border border-slate-100 mx-auto lg:mx-0">
                   <h2 className="text-lg sm:text-xl font-black text-[#0c2e64] leading-tight mb-4 text-center lg:text-left">
-                    Next-Gen MBA with India's No. 1<br />
+                    Next-Gen MBA with UGC-Entitled<br />
                     Online University
                   </h2>
 
@@ -549,7 +549,7 @@ export default function AmityOnlineMbaPage({
             </div>
             <div className="bg-white border border-[#e9edf3] rounded-[19px] p-5 text-center shadow-[0_10px_28px_rgba(20,35,60,0.06)]">
               <strong className="block text-2xl sm:text-3xl font-black text-[#1b325e]">
-                450+
+                Leading
               </strong>
               <span className="block mt-1 text-[#687385] text-xs sm:text-sm font-medium">
                 Hiring Partners
@@ -1301,7 +1301,7 @@ export default function AmityOnlineMbaPage({
                 </div>
                 <div className="bg-white/10 border border-white/20 rounded-2xl p-4 text-center backdrop-blur-xs">
                   <strong className="text-xl sm:text-2xl font-black text-[#ffd044] block">
-                    450+
+                    Leading
                   </strong>
                   <span className="text-xs text-[#e3edfa] font-medium mt-0.5 block">
                     Hiring Partners
