@@ -288,23 +288,6 @@ export default function OnlineManipalMcaPage({
 
   return (
     <div className="min-h-screen bg-[#f8f7fd] text-[#1e1742] font-sans selection:bg-[#e85923] selection:text-white">
-      {/* Top Compliance Bar */}
-      <div className="bg-[#140f2e] text-[#a59ec7] text-[11px] py-1.5 px-4 border-b border-white/5 font-semibold">
-        <div className="w-[min(1220px,94%)] mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-left">
-          <div className="flex items-center gap-1.5 mx-auto sm:mx-0">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>
-              Independent Education Guidance: <strong className="text-white font-bold">CollegeVihar</strong> (Online Manipal)
-            </span>
-          </div>
-          <div className="hidden sm:flex items-center gap-4 text-slate-300">
-            <span>Admission Helpline: <strong className="text-white">+91 9266585858</strong></span>
-            <span>•</span>
-            <a href="/disclaimer" className="text-[#f5c84b] hover:underline font-semibold">Statutory Disclosure</a>
-          </div>
-        </div>
-      </div>
-
       {/* 1. CLEAN WHITE NAVBAR (Matching onlinemanipalmba) */}
       <nav className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#eae6f5] shadow-[0_2px_12px_rgba(30,23,66,0.04)]">
         <div className="w-[min(1220px,94%)] mx-auto h-[72px] flex items-center justify-between gap-4">
