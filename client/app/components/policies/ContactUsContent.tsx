@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, FormEvent } from "react";
+import Link from "next/link";
 
 export default function ContactUsContent() {
   const [formStatus, setFormStatus] = useState<
