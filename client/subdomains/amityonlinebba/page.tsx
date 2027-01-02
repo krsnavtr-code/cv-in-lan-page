@@ -497,7 +497,7 @@ export default function AmityOnlineBbaPage({
                         Online and its associates can contact me with updates
                         &amp; notifications via Email, SMS, WhatsApp, and Voice
                         call as per its Privacy Policy. This consent will
-                        override any registration for DNC / NDNC.
+                        I authorise CollegeVihar Pvt. Ltd. to contact me via phone call, WhatsApp, and email regarding my programme enquiry.
                       </span>
                     </label>
 

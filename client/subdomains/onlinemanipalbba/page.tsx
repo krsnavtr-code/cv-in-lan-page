@@ -27,9 +27,9 @@ export const data = {
     "NIRF Top Ranked",
     "AIU Recognized",
   ],
-  badge: "ADMISSIONS OPEN FOR 2026 BATCH",
+  badge: "ADMISSIONS OPEN FOR 2027 BATCH",
   heroTitle:
-    "Online Manipal BBA – Fees, Eligibility, Specialisations & Admission 2026",
+    "Online Manipal BBA – Fees, Eligibility, Specialisations & Admission 2027",
   heroSubtitle:
     "Start your business career with Manipal University Jaipur's NAAC A+ UGC-DEB approved 3-Year Online BBA. Comprehensive management modules, free Coursera access, and career mentorship.",
   heroFacts: [
@@ -53,7 +53,7 @@ export const data = {
         "Earn an undergraduate degree from Manipal University Jaipur, backed by a 70+ year legacy of excellence in higher education.",
     },
     {
-      title: "UGC-DEB Recognized & Globally Accepted",
+      title: "UGC-DEB Entitled Online Degree",
       description:
         "Equivalent to a regular on-campus BBA degree for higher studies (MBA, MS abroad) and corporate/government jobs.",
     },
@@ -301,9 +301,9 @@ export const data = {
     },
   ],
   seo: {
-    title: "Online Manipal BBA 2026 – Admission, Fees, Eligibility & Syllabus",
+    title: "Online Manipal BBA 2027 – Admission, Fees, Eligibility & Syllabus",
     description:
-      "Get complete details on Manipal University Jaipur Online BBA 2026. Explore semester subjects, fees, eligibility criteria, and apply with College Vihar guidance.",
+      "Get complete details on Manipal University Jaipur Online BBA 2027. Explore semester subjects, fees, eligibility criteria, and apply with College Vihar guidance.",
     keywords: [
       "online manipal bba",
       "manipal online bba fees",

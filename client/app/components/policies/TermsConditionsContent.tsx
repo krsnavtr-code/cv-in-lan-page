@@ -31,10 +31,10 @@ export default function TermsConditionsContent() {
             <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>IGNOU (Indira Gandhi National Open University)</strong>, CollegeVihar provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
           </li>
           <li>
-            <strong>Free Counseling &amp; Comparison:</strong> Unbiased evaluation of program structures, duration, fee breakdowns, eligibility criteria, and career electives.
+            <strong>Free Counseling &amp; Comparison:</strong> Comparative overview of program structures, duration, fee breakdowns, eligibility criteria, and career electives.
           </li>
           <li>
-            <strong>Fee &amp; EMI Assistance:</strong> Providing information on official university fee structures; all tuition and examination fees are payable directly through the respective university&apos;s official payment channels.
+            <strong>Fee Structure Information:</strong> Providing information on official university fee structures; any EMI or installment options are subject to the respective university or third-party lender terms. All tuition and examination fees are payable directly through the respective university&apos;s official payment channels.
           </li>
         </ul>
       </div>

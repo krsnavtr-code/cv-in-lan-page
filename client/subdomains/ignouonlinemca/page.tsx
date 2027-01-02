@@ -1134,7 +1134,7 @@ export default function IgnouOnlineMcaPage({
               Real Student Reviews
             </span>
             <h2 className="text-2xl sm:text-4xl font-black text-[#071a36] mt-3 mb-3 tracking-tight">
-              Trusted by 18,500+ Tech Learners
+              Trusted IGNOU Admission Guidance
             </h2>
             <p className="text-sm sm:text-base text-[#5c6e85]">
               Read how working professionals and graduates transformed their tech career with IGNOU Online MCA.

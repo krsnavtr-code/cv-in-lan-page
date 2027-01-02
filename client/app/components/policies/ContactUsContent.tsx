@@ -199,6 +199,24 @@ export default function ContactUsContent() {
               </select>
             </div>
 
+            <div className="flex items-start gap-2.5 text-xs text-slate-600">
+              <input
+                type="checkbox"
+                id="contact-consent"
+                name="consent"
+                required
+                defaultChecked
+                className="mt-0.5 rounded border-slate-300 text-[#0a2540] focus:ring-[#0a2540]"
+              />
+              <label htmlFor="contact-consent" className="leading-relaxed">
+                I authorise CollegeVihar Pvt. Ltd. to contact me via phone call, WhatsApp, and email regarding my programme enquiry, in accordance with the{" "}
+                <Link href="/privacy-policy" className="text-blue-700 underline font-semibold">
+                  Privacy Policy
+                </Link>
+                .
+              </label>
+            </div>
+
             <button
               type="submit"
               disabled={formStatus === "submitting"}

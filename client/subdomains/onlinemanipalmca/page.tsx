@@ -294,7 +294,7 @@ export default function OnlineManipalMcaPage({
           <div className="flex items-center gap-1.5 mx-auto sm:mx-0">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
             <span>
-              Authorized Admission &amp; Marketing Channel Partner: <strong className="text-white font-bold">CollegeVihar</strong> (Online Manipal)
+              Independent Education Guidance: <strong className="text-white font-bold">CollegeVihar</strong> (Online Manipal)
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-4 text-slate-300">
@@ -577,7 +577,7 @@ export default function OnlineManipalMcaPage({
                     >
                       I authorize Online Manipal and its associates to contact me with updates &amp;
                       notifications via email, SMS, WhatsApp, and voice call. This consent will
-                      override any registration for DNC / NDNC. *
+                      I authorise CollegeVihar Pvt. Ltd. to contact me via phone call, WhatsApp, and email regarding my programme enquiry.
                     </label>
                   </div>
 
@@ -1176,7 +1176,7 @@ export default function OnlineManipalMcaPage({
       <section className="bg-gradient-to-r from-sky-700 via-indigo-700 to-sky-800 text-white py-12">
         <div className="w-[min(1220px,94%)] mx-auto text-center">
           <span className="inline-block px-3.5 py-1 bg-white/20 text-white text-xs font-extrabold rounded-full backdrop-blur-xs mb-3">
-            Limited Batch Seats for 2026
+            Admissions Open for 2027 Batch
           </span>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black mb-3 tracking-tight">
             Ready to Become a Next-Gen Software Architect?

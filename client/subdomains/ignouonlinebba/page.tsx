@@ -102,7 +102,7 @@ export default function IgnouOnlineBbaPage({
     {
       num: "01",
       title: "AICTE Recognised",
-      desc: "IGNOU's MBA Online (BBA) is listed by the University as an AICTE recognised programme.",
+      desc: "IGNOU's Online BBA is listed by the University as an AICTE recognised programme.",
     },
     {
       num: "02",
@@ -236,10 +236,10 @@ export default function IgnouOnlineBbaPage({
     },
     {
       q: "Is IGNOU Online BBA AICTE recognised?",
-      a: "Yes. IGNOU's official MBA Online (BBA) programme is approved and recognised by the All India Council for Technical Education (AICTE) and UGC-DEB.",
+      a: "Yes. IGNOU's official Online BBA programme is approved and recognised by the All India Council for Technical Education (AICTE) and UGC-DEB.",
     },
     {
-      q: "Can working professionals pursue this MBA?",
+      q: "Can working professionals pursue this BBA?",
       a: "Yes. IGNOU specifically lists working personnel and working professionals among the primary target learners with self-paced digital learning materials and weekend counseling.",
     },
     {
@@ -252,23 +252,6 @@ export default function IgnouOnlineBbaPage({
 
   return (
     <div className="min-h-screen bg-[#f5f8fc] text-[#12233b] font-sans antialiased selection:bg-[#f3c64b] selection:text-[#071a36]">
-      {/* Top Compliance Bar */}
-      <div className="bg-[#06182f] text-slate-300 text-[11px] py-1.5 px-4 border-b border-white/10 font-semibold">
-        <div className="max-w-[1180px] mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-left">
-          <div className="flex items-center gap-1.5 mx-auto sm:mx-0">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>
-              CollegeVihar – Independent Higher Education Guidance Advisory for IGNOU Programmes
-            </span>
-          </div>
-          <div className="hidden sm:flex items-center gap-3 text-slate-300">
-            <span>Student Helpline: <strong className="text-white">+91 9266585858</strong></span>
-            <span>•</span>
-            <a href="/disclaimer" className="text-[#f4c64b] hover:underline">Statutory Disclosure</a>
-          </div>
-        </div>
-      </div>
-
       {/* 1. TOP HEADER & HERO CONTAINER */}
       <div className="pt-4 sm:pt-6 pb-2 bg-gradient-to-b from-[#eaf2fb] via-[#f5f8fc] to-[#f5f8fc]">
         <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
@@ -458,10 +441,10 @@ export default function IgnouOnlineBbaPage({
               Why IGNOU Online BBA
             </span>
             <h2 className="text-2xl sm:text-4xl font-black text-[#102541] mt-2 mb-3 tracking-tight">
-              A flexible MBA built around your schedule
+              A flexible BBA built around your schedule
             </h2>
             <p className="text-sm sm:text-base text-[#637289] leading-relaxed">
-              The official MBA Online programme is listed by IGNOU as AICTE recognised and designed for fresh graduates and working personnel.
+              The official Online BBA programme is listed by IGNOU as AICTE recognised and designed for 10+2 pass students and aspiring business professionals.
             </p>
           </div>
 
@@ -558,7 +541,7 @@ export default function IgnouOnlineBbaPage({
               Who can apply?
             </h2>
             <p className="text-sm sm:text-base text-[#637289] leading-relaxed">
-              Eligibility follows the current IGNOU MBA Online programme listing.
+              Eligibility follows the current IGNOU Online BBA programme listing.
             </p>
           </div>
 
@@ -594,7 +577,7 @@ export default function IgnouOnlineBbaPage({
               Learn the foundations of modern management
             </h2>
             <p className="text-sm sm:text-base text-[#637289] leading-relaxed">
-              The current MBA Online course structure includes contemporary management subjects across four semesters.
+              The current Online BBA course structure includes contemporary management subjects across six semesters.
             </p>
           </div>
 
@@ -647,7 +630,7 @@ export default function IgnouOnlineBbaPage({
               Explore management specialisation pathways
             </h2>
             <p className="text-sm sm:text-base text-[#637289] leading-relaxed">
-              IGNOU currently lists dedicated MBA programmes in several functional areas alongside the general MBA.
+              IGNOU currently lists core business administration subjects and management electives.
             </p>
           </div>
 
@@ -746,7 +729,7 @@ export default function IgnouOnlineBbaPage({
         <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
           <div className="bg-gradient-to-r from-[#071a36] to-[#155ca4] text-white rounded-[28px] p-8 sm:p-12 text-center shadow-[0_22px_52px_rgba(7,26,54,0.18)] border border-white/10">
             <h2 className="text-2xl sm:text-4xl font-black mb-3 leading-tight">
-              Ready to explore your IGNOU MBA?
+              Ready to explore your IGNOU BBA?
             </h2>
             <p className="text-sm sm:text-base text-[#dbe8f8] max-w-[700px] mx-auto mb-6 leading-relaxed">
               Check your eligibility, understand the fee structure, and get guidance for the current admission cycle.
@@ -865,7 +848,7 @@ export default function IgnouOnlineBbaPage({
             </button>
 
             <h2 className="text-xl sm:text-2xl font-black text-[#071a36] mb-1.5">
-              Get IGNOU MBA Details
+              Get IGNOU BBA Details
             </h2>
             <p className="text-xs text-[#637289] mb-5 leading-relaxed">
               Tell us a few details and our admission support team will help you understand eligibility, fees, and the application process.

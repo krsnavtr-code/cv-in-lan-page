@@ -148,7 +148,7 @@ export default function AboutUsContent() {
           <li className="flex items-start gap-2.5">
             <span className="text-emerald-600 font-bold text-base">✓</span>
             <div>
-              <strong>100% Free &amp; Unbiased Counselling:</strong> We do not charge students any consultation fees for academic counselling or university comparison.
+              <strong>100% Free Academic Counselling:</strong> We do not charge students any consultation fees for academic counselling or university comparison.
             </div>
           </li>
           <li className="flex items-start gap-2.5">

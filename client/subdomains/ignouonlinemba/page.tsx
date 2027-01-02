@@ -252,23 +252,6 @@ export default function IgnouOnlineMbaPage({
 
   return (
     <div className="min-h-screen bg-[#f5f8fc] text-[#12233b] font-sans antialiased selection:bg-[#f3c64b] selection:text-[#071a36]">
-      {/* Top Compliance Bar */}
-      <div className="bg-[#06182f] text-slate-300 text-[11px] py-1.5 px-4 border-b border-white/10 font-semibold">
-        <div className="max-w-[1180px] mx-auto flex flex-wrap items-center justify-between gap-2 text-center sm:text-left">
-          <div className="flex items-center gap-1.5 mx-auto sm:mx-0">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>
-              CollegeVihar – Independent Higher Education Guidance Advisory for IGNOU Programmes
-            </span>
-          </div>
-          <div className="hidden sm:flex items-center gap-3 text-slate-300">
-            <span>Student Helpline: <strong className="text-white">+91 9266585858</strong></span>
-            <span>•</span>
-            <a href="/disclaimer" className="text-[#f4c64b] hover:underline">Statutory Disclosure</a>
-          </div>
-        </div>
-      </div>
-
       {/* 1. TOP HEADER & HERO CONTAINER */}
       <div className="pt-4 sm:pt-6 pb-2 bg-gradient-to-b from-[#eaf2fb] via-[#f5f8fc] to-[#f5f8fc]">
         <div className="max-w-[1180px] mx-auto px-4 sm:px-6">
